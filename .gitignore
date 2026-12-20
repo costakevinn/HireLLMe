@@ -14,3 +14,6 @@ __pycache__/
 
 # Personal work notes, not part of the repository
 STATUS.md
+
+# Personal instructions to Claude, not part of the repository
+CLAUDE.md
