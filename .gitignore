@@ -11,3 +11,6 @@ data/raw/triage.jsonl
 # Python
 __pycache__/
 *.pyc
+
+# Personal work notes, not part of the repository
+STATUS.md
